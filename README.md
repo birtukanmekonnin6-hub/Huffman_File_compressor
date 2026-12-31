@@ -14,8 +14,24 @@ This project is command-line  file compressor and decompressor in python built a
 - Python 3
 - Standard library only (no external packages)
 ## Project Structure Huffman
-_File_Compressor/ │ ├── main.py ├── huffman.py ├── compressor.py ├── decompressor.py ├── generate
-_tests.py │ ├── tests/ │ ├── empty.txt │ ├── repeated.txt │ ├── banana.txt │ ├── abcd.txt │ ├── binary.bin │ └── repetitive.txt │ ├── README.md └── report.md
+Huffman_File_Compressor/
+│
+├── main.py
+├── huffman.py
+├── compressor.py
+├── decompressor.py
+├── generate_tests.py
+│
+├── tests/
+│   ├── empty.txt
+│   ├── repeated.txt
+│   ├── banana.txt
+│   ├── abcd.txt
+│   ├── binary.bin
+│   └── repetitive.txt
+│
+├── README.md
+└── report.md
 ## How to Run 
 Run all commands from the project directory.
 1. Compress a file python 
@@ -52,7 +68,7 @@ This build made the practical trade offs of Huffman coding clear. Especially how
 **ID:** UGR/3310/17
 
 **Student 2:** Birtukan Mekonin  
-**ID:** UGR/
+**ID:** UGR/7032/17
 
 
 
