@@ -13,7 +13,9 @@ This project is command-line  file compressor and decompressor in python built a
 ## Requirements 
 - Python 3
 - Standard library only (no external packages)
-## Project Structure Huffman
+## Project Structure
+
+```text
 Huffman_File_Compressor/
 │
 ├── main.py
@@ -32,6 +34,9 @@ Huffman_File_Compressor/
 │
 ├── README.md
 └── report.md
+```
+
+
 ## How to Run 
 Run all commands from the project directory.
 1. Compress a file python 
